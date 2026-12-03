@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-03-lottery",
+  "week_of": "2026-11-30",
+  "body": "Maryland Lottery and Gaming Control Commission",
+  "title": "Sample — Lottery and Gaming Control Commission",
+  "meeting_date": "2026-12-03",
+  "tags": ["Gaming", "Hospitality"],
+  "summary_bullets": [
+    "Sample summary: placeholder text for a gaming commission meeting.",
+    "Sample summary: no license, facility, or applicant is named.",
+    "Sample summary: hospitality is tagged here only to show the filter."
+  ],
+  "body_html": "<h2>Sample briefing</h2><p>This sample is layout copy. It should not be read as an account of a Lottery and Gaming Control Commission meeting.</p><h3>Sample matter</h3><p>A second style of citation, [01:02:03], is included so a long timestamp still becomes a link.</p><ul><li>Sample point on procedure.</li><li>Sample point with no quotation.</li></ul>",
+  "sources": [
+    { "label": "Sample agenda", "url": "https://example.com/sample-agendas/lottery-gaming" },
+    { "label": "Sample materials", "url": "https://example.com/sample-materials/lottery-gaming" }
+  ],
+  "recording_url": "https://youtu.be/00000000000",
+  "timestamps": [{ "label": "Sample matter", "seconds": 3723 }],
+  "docx_file": "lottery.docx",
+  "pdf_file": "lottery.pdf",
+  "summary_audio": "lottery_summary.mp3",
+  "full_audio": "lottery_full.mp3"
+}

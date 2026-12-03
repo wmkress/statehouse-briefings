@@ -1,0 +1,151 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --navy: #1a3866;
+  --ink: #14233a;
+  --cream: #f6f3ec;
+  --paper: #fbf9f4;
+  --gold: #d4a932;
+  --rule: #d9d0c1;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: "DM Sans", "Helvetica Neue", Arial, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, .font-serif {
+  font-family: "Playfair Display", Georgia, "Times New Roman", serif;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+}
+
+::selection {
+  background: var(--gold);
+  color: var(--ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--navy);
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 80;
+  background: var(--navy);
+  color: var(--cream);
+  padding: 0.6rem 1rem;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+.hp {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+dialog.sheet {
+  border: 0;
+  padding: 0;
+  width: min(36rem, calc(100% - 1.5rem));
+  max-height: min(90vh, 44rem);
+  background: var(--paper);
+  color: inherit;
+}
+
+dialog.sheet::backdrop {
+  background: rgba(16, 36, 63, 0.62);
+}
+
+.briefing-body h2,
+.briefing-body h3,
+.briefing-body h4 {
+  margin: 2rem 0 0.75rem;
+  line-height: 1.2;
+  color: var(--navy);
+}
+
+.briefing-body h2 { font-size: 1.85rem; }
+.briefing-body h3 { font-size: 1.4rem; }
+
+.briefing-body p,
+.briefing-body ul,
+.briefing-body ol,
+.briefing-body blockquote,
+.briefing-body table {
+  margin: 1rem 0 0;
+}
+
+.briefing-body ul,
+.briefing-body ol {
+  padding-left: 1.25rem;
+}
+
+.briefing-body ul { list-style: disc; }
+.briefing-body ol { list-style: decimal; }
+
+.briefing-body li + li {
+  margin-top: 0.35rem;
+}
+
+.briefing-body a {
+  color: var(--navy);
+  text-decoration: underline;
+  text-decoration-color: var(--navy);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+.briefing-body a.timestamp {
+  font-variant-numeric: tabular-nums;
+  text-decoration-thickness: 1px;
+  white-space: nowrap;
+}
+
+.briefing-body blockquote {
+  border-left: 2px solid var(--gold);
+  padding-left: 1rem;
+  color: var(--navy);
+}
+
+.briefing-body table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.briefing-body th,
+.briefing-body td {
+  border-bottom: 1px solid var(--rule);
+  text-align: left;
+  padding: 0.45rem 0.5rem 0.45rem 0;
+  vertical-align: top;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
