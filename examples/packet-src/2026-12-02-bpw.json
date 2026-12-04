@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-02-bpw",
+  "week_of": "2026-11-30",
+  "body": "Board of Public Works",
+  "title": "Sample — Board of Public Works meeting",
+  "meeting_date": "2026-12-02",
+  "tags": ["Energy", "Labor"],
+  "summary_bullets": [
+    "Sample summary: this card uses placeholder language so the layout can be reviewed.",
+    "Sample summary: it is not a record of a Board of Public Works meeting.",
+    "Sample summary: no vote, quotation, or person is described.",
+    "Sample summary: the recording mark below is a sample address, not an official archive."
+  ],
+  "body_html": "<h2>Sample briefing</h2><p>This document is placeholder text for layout and access review. It is not a record of a meeting, and it does not describe testimony or a decision.</p><h3>Sample item</h3><p>A sample agenda item is noted here so the page can show a heading, a list, and a recording citation. The mark [00:12:05] is where a link to the source recording would open.</p><ul><li>Sample point prepared for readers who can open the full briefing.</li><li>Another sample point, with no attribution.</li></ul><p>The materials listed under sources are example links only.</p>",
+  "sources": [
+    { "label": "Sample agenda", "url": "https://example.com/sample-agendas/board-of-public-works" },
+    { "label": "Sample materials", "url": "https://example.com/sample-materials/board-of-public-works" }
+  ],
+  "recording_url": "https://www.youtube.com/watch?v=00000000000",
+  "timestamps": [{ "label": "Sample item", "seconds": 725 }],
+  "docx_file": "bpw.docx",
+  "pdf_file": "bpw.pdf",
+  "summary_audio": "bpw_summary.mp3",
+  "full_audio": "bpw_full.mp3"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-01-hscrc",
+  "week_of": "2026-11-30",
+  "body": "Health Services Cost Review Commission",
+  "title": "Sample — HSCRC public meeting",
+  "meeting_date": "2026-12-01",
+  "tags": ["Health Care"],
+  "summary_bullets": [
+    "Sample summary: placeholder text for a health-care commission meeting.",
+    "Sample summary: nothing here reports a rate, a hospital, or a speaker.",
+    "Sample summary: the full note is withheld from signed-out readers."
+  ],
+  "body_html": "<h2>Sample briefing</h2><p>This sample stands in for a commission note. It contains no figures from a real docket and no names.</p><h3>Sample discussion</h3><p>The citation [00:06:40] shows the recording link a client would follow. Treat the surrounding sentences as furniture for the page, not as minutes.</p><ul><li>Sample observation about process, with no institution named beyond the heading.</li><li>Sample observation that the written copy and the narration carry the same placeholder.</li></ul>",
+  "sources": [
+    { "label": "Sample agenda", "url": "https://example.com/sample-agendas/hscrc" }
+  ],
+  "recording_url": "https://example.com/sample-recordings/hscrc",
+  "timestamps": [{ "label": "Sample discussion", "seconds": 400 }],
+  "docx_file": "hscrc.docx",
+  "pdf_file": "hscrc.pdf",
+  "summary_audio": "hscrc_summary.mp3",
+  "full_audio": "hscrc_full.mp3"
+}
