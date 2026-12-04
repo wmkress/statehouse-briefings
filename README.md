@@ -55,7 +55,10 @@ Every secret comes from the environment. `.env.example` lists them.
 | `TTS_MODEL` | Speech model. Default `tts-1`. This is the only model setting |
 | `APP_BASE_URL` | Public origin with no trailing slash, used in magic links, the sitemap, and Open Graph URLs |
 | `STORAGE_DRIVER` | `local` or `replit`. On Replit, an unset driver uses App Storage |
-| `STORAGE_DIR` | Directory for local files. Default `./data/uploads` |
+| `STORAGE_DIR` | Directory for local files. Default `./data/uploads`. Also used when Replit storage has no bucket |
+| `STORAGE_BUCKET_ID` | Optional App Storage bucket override. Wins over the ids Replit provides |
+| `DEFAULT_OBJECT_STORAGE_BUCKET_ID` | Bucket id Replit sets when App Storage is provisioned. Read when `STORAGE_BUCKET_ID` is empty |
+| `REPLIT_DEFAULT_BUCKET_ID` | Accepted alias for the same bucket id, read after `DEFAULT_OBJECT_STORAGE_BUCKET_ID` |
 | `ANALYTICS_SRC` | Optional HTTPS URL of a measurement script. Empty means no analytics |
 | `PORT` | Listen port. Default `5000` |
 | `SEED_SAMPLE` | Load the labeled sample week into an empty database. Defaults to on in development and off in production |
@@ -133,7 +136,7 @@ Sign-in is a magic link only. Session cookies are HTTP-only and, in production, 
 
 1. Create the Git repository from this project (the Create repo control in the agent view, if this checkout does not have a permanent remote yet).
 2. In Replit, create a new App and choose **Import from Git**. Point it at that repository. The `.replit` file starts `npm run dev` and the deployment runs `npm run build` then `npm start`.
-3. Open the App Storage tool so uploaded packets survive a restart. Leave `STORAGE_DRIVER` unset, or set it to `replit`. The app selects Replit storage when it sees `REPL_ID`.
+3. Open the App Storage tool and create a bucket so uploaded packets survive a restart. Leave `STORAGE_DRIVER` unset, or set it to `replit`. The app selects Replit storage when it sees `REPL_ID`. It uses the bucket in `STORAGE_BUCKET_ID` if you set one, otherwise `DEFAULT_OBJECT_STORAGE_BUCKET_ID` (the id Replit writes when App Storage is provisioned), then `REPLIT_DEFAULT_BUCKET_ID`, then the default bucket from the Replit sidecar. If none of those is set, it stores files under `STORAGE_DIR` and logs a warning instead of exiting.
 4. Add a Postgres database. Replit sets `DATABASE_URL`.
 5. In Secrets, set `SESSION_SECRET`, `ADMIN_EMAILS`, `MAIL_FROM`, `APP_BASE_URL`, and `RESEND_API_KEY`. Add `OPENAI_API_KEY` when you want generated narration. Set `TTS_VOICE` and `TTS_MODEL` only if alloy / tts-1 is not the voice you want.
 6. Set `APP_BASE_URL` to the Replit dev URL while you are trying sign-in, then to `https://statehousebriefings.com` before the domain goes live. Magic links use this value.

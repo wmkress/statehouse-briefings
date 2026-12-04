@@ -13,7 +13,7 @@ await runMigrations(db);
 const result = await seedIfEmpty({
   db,
   config,
-  storage: createStorage(config.storageDriver, config.storageDir),
+  storage: await createStorage(config.storageDriver, config.storageDir),
   email: new ResendEmailSender(config),
   tts: createTtsProvider(config),
 });
